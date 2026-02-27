@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+html {
+  background:
+    radial-gradient(
+      1200px 600px at 20% 0%,
+      rgba(120, 180, 255, 0.22),
+      rgba(0, 0, 0, 0)
+    ),
+    radial-gradient(
+      900px 600px at 80% 10%,
+      rgba(255, 167, 220, 0.16),
+      rgba(0, 0, 0, 0)
+    ),
+    radial-gradient(
+      1000px 800px at 50% 100%,
+      rgba(110, 255, 204, 0.1),
+      rgba(0, 0, 0, 0)
+    ),
+    linear-gradient(180deg, #07090d, #070a10 45%, #05070b);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #05070b;
+}
+
+body {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
